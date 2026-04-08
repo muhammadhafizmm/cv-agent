@@ -1,0 +1,200 @@
+personal:
+  name: "Alex Rivera"
+  subtitle: "Senior Software Engineer – React • TypeScript • Node.js"
+  email: "alex.rivera@example.com"
+  phone: "+1 555 123 4567"
+  linkedin: "linkedin.com/in/alexrivera"
+  github: "github.com/alexrivera"
+  location: "San Francisco, CA"
+  summary: ""
+
+education:
+  - institution: "University of California, Berkeley"
+    degree: "Bachelor of Science in Computer Science (GPA: 3.8 / 4.0)"
+    period: "Aug 2016 – May 2020"
+    notes: "Concentration: Systems and Human-Computer Interaction"
+
+# Lightweight index — one entry per knowledge_base item, used by AI to navigate quickly.
+# Keep this in sync with knowledge_base (same ids, types, labels).
+index:
+  - id: "acme_corp_se2_2022"
+    type: experience
+    label: "Software Engineer II at Acme Corp"
+    period: "Mar 2022 – Present"
+  - id: "startup_xyz_se_2020"
+    type: experience
+    label: "Software Engineer at Startup XYZ"
+    period: "Jun 2020 – Feb 2022"
+  - id: "freelance_ecommerce_platform"
+    type: project
+    label: "Freelance – E-Commerce Platform Rebuild"
+  - id: "aws_solutions_architect_cert"
+    type: course
+    label: "AWS Solutions Architect – Associate"
+    period: "Jan 2023"
+  - id: "skills_fullstack_2024"
+    type: skill_set
+    label: "Full-Stack & Cloud Engineering Skills"
+
+# All content lives here. Each entry has a `type` field.
+# The CV generator selects, ranks, and rewrites from these entries for each job.
+#
+# Types:
+#   experience  — a job or employment role
+#   project     — a freelance or side project
+#   course      — a course, bootcamp, or certification
+#   skill_set   — your skills (one entry is usually enough)
+#   achievement — performance review, retrospective, or detailed achievement log
+knowledge_base:
+
+  # ── Experiences ──────────────────────────────────────────────────────────────
+
+  - id: "acme_corp_se2_2022"
+    type: experience
+    organization: "Acme Corp"
+    title: "Software Engineer II"
+    period: "Mar 2022 – Present"
+    location: "San Francisco, CA"
+    tags:
+      - frontend
+      - backend
+      - typescript
+      - react
+      - node
+      - aws
+      - ci-cd
+      - observability
+    skills_demonstrated:
+      - React
+      - TypeScript
+      - Node.js
+      - PostgreSQL
+      - AWS Lambda
+      - AWS S3
+      - GitHub Actions
+      - Datadog
+    summary: >
+      Owned the customer-facing checkout and payments surface, reducing checkout
+      drop-off by 18% and leading the migration of a monolith service to
+      Lambda-based microservices.
+    highlights:
+      - "Redesigned checkout flow in React + TypeScript, reducing drop-off rate by 18% and increasing completed purchases by $2.1M ARR."
+      - "Led migration of payments monolith to AWS Lambda microservices, cutting p99 latency from 1.4s to 320ms."
+      - "Built internal feature-flag system adopted across 12 production services, eliminating long-lived branches."
+      - "Set up Datadog dashboards and PagerDuty alerts; reduced mean time to detect incidents from 22 min to 4 min."
+    metrics:
+      - "Checkout drop-off reduced: 18%"
+      - "Revenue impact: +$2.1M ARR"
+      - "p99 latency: 1.4s → 320ms"
+      - "Incident detection time: 22 min → 4 min"
+
+  - id: "startup_xyz_se_2020"
+    type: experience
+    organization: "Startup XYZ"
+    title: "Software Engineer"
+    period: "Jun 2020 – Feb 2022"
+    location: "Remote"
+    tags:
+      - frontend
+      - react
+      - graphql
+      - mobile
+      - react-native
+    skills_demonstrated:
+      - React
+      - React Native
+      - GraphQL
+      - Apollo Client
+      - Python
+      - Django
+    summary: >
+      Delivered consumer-facing mobile and web features for a B2C marketplace,
+      from initial launch through 50k daily active users.
+    highlights:
+      - "Built the iOS and Android app from scratch using React Native; app reached 50k DAU within 6 months of launch."
+      - "Implemented GraphQL API layer with Apollo, reducing average page data load from 1.8s to 0.6s."
+      - "Contributed Django backend endpoints and admin tooling to unblock frontend delivery."
+    metrics:
+      - "Mobile DAU at launch: 50k within 6 months"
+      - "Page load reduction: 1.8s → 0.6s"
+
+  # ── Projects ─────────────────────────────────────────────────────────────────
+
+  - id: "freelance_ecommerce_platform"
+    type: project
+    organization: "Independent Client"
+    title: "E-Commerce Platform Rebuild"
+    technologies: "Next.js, Stripe, PostgreSQL, Vercel"
+    tags:
+      - frontend
+      - ecommerce
+      - next-js
+      - stripe
+    skills_demonstrated:
+      - Next.js
+      - Stripe
+      - PostgreSQL
+      - Vercel
+    summary: >
+      Rebuilt a boutique retailer's store on Next.js with Stripe, replacing a
+      legacy Shopify theme and cutting page load time in half.
+    highlights:
+      - "Replaced legacy Shopify theme with a custom Next.js storefront, reducing LCP from 4.1s to 1.9s."
+      - "Integrated Stripe Checkout and subscription billing, enabling a new recurring revenue stream."
+      - "Deployed on Vercel with preview environments per PR, accelerating client review cycles."
+
+  # ── Courses / Certifications ──────────────────────────────────────────────────
+
+  - id: "aws_solutions_architect_cert"
+    type: course
+    organization: "Amazon Web Services"
+    title: "AWS Certified Solutions Architect – Associate"
+    period: "Jan 2023"
+    location: "Online"
+    tags:
+      - aws
+      - cloud
+      - infrastructure
+    skills_demonstrated:
+      - AWS EC2
+      - AWS Lambda
+      - AWS RDS
+      - AWS S3
+      - AWS CloudFormation
+      - Cloud Architecture
+    summary: >
+      Passed the AWS SAA-C03 exam, validating ability to design resilient,
+      cost-optimized cloud architectures on AWS.
+    highlights:
+      - "Completed AWS Solutions Architect – Associate certification (SAA-C03)."
+      - "Covered VPC design, IAM, Lambda, RDS, S3, CloudFormation, and cost optimization patterns."
+
+  # ── Skills ───────────────────────────────────────────────────────────────────
+
+  - id: "skills_fullstack_2024"
+    type: skill_set
+    tags:
+      - frontend
+      - backend
+      - cloud
+      - mobile
+    skills_demonstrated:
+      - JavaScript
+      - TypeScript
+      - Python
+      - React
+      - React Native
+      - Next.js
+      - Node.js
+      - GraphQL
+      - PostgreSQL
+      - AWS
+      - Docker
+      - Terraform
+    skills_structured:
+      programming_languages: "JavaScript, TypeScript, Python, Go"
+      frameworks_tools: "React, React Native, Next.js, Node.js, GraphQL, Apollo, Django, PostgreSQL, Redis, Docker, Terraform, AWS, GitHub Actions, Datadog"
+      concepts: "Microservices, RESTful APIs, CI/CD, Feature Flags, Observability, Agile, Infrastructure as Code"
+    summary: >
+      Full-stack engineering skills developed across B2C product, B2B SaaS, and
+      freelance engagements, with depth in React/TypeScript and AWS.
