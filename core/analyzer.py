@@ -58,7 +58,7 @@ def analyze_job_posting(job_text: str, model: str, client: anthropic.Anthropic) 
 
     message = client.messages.create(
         model=model,
-        max_tokens=1024,
+        max_tokens=16000,
         messages=[{"role": "user", "content": prompt}],
     )
 

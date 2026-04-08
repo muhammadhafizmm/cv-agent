@@ -1,4 +1,5 @@
 output/
+jobs/
 profile.yaml
 __pycache__/
 *.pyc

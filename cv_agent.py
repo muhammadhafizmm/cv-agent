@@ -199,7 +199,7 @@ def add_knowledge_interactive(config: dict) -> None:
     )
     message = client.messages.create(
         model=config["model"],
-        max_tokens=4096,
+        max_tokens=16000,
         messages=[{"role": "user", "content": prompt}],
     )
 
@@ -380,7 +380,14 @@ def cli(
         with open(job_file) as f:
             job_text = f.read()
     elif job_posting:
-        job_text = job_posting
+        # If the positional arg looks like a file path, read it automatically
+        # instead of treating it as raw job text.
+        p = Path(job_posting)
+        if p.suffix in (".txt", ".md") or (p.exists() and p.is_file()):
+            with open(p) as f:
+                job_text = f.read()
+        else:
+            job_text = job_posting
     else:
         click.echo(click.get_current_context().get_help())
         sys.exit(0)
